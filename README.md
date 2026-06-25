@@ -8,11 +8,17 @@ Skrip ini adalah alat otomatisasi untuk melakukan pengujian keamanan akun Facebo
 * Pengecekan otomatis hasil (OK/CP).
 * Menggunakan User-Agent random.
 
-## Cara Instalasi
-pip install requests bs4 mechanize colorama studiomask fututes
+## Menggunakan
+* Menggunakan module
+* requests
+* mechanize
+* studiomask
+* futures
+* bs4
 
 ```bash
 git clone https://github.com/RyotaXD/mbf
 cd mbf
+pip install requests mechanize bs4 futures studiomask
 chmod +x mbf
 ./mbf
